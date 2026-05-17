@@ -17,7 +17,7 @@ pipeline {
                 // Method 2: Manual git clone/pull to specific folder
                 dir('source-code') {  // ← Pulls into 'source-code' folder
                     git branch: 'develop',
-                        url: 'https://github.com/yourusername/your-repo.git',
+                        url: 'https://github.com/vasssiim/react-app.git',
                         credentialsId: 'github-pat'  // Optional
                 }
                 
