@@ -18,7 +18,7 @@ pipeline {
                 dir('source-code') {  // ← Pulls into 'source-code' folder
                     git branch: 'develop',
                         url: 'https://github.com/yourusername/your-repo.git',
-                        credentialsId: 'your-git-credentials-id'  // Optional
+                        credentialsId: 'github-pat'  // Optional
                 }
                 
                 // Show files after pull
